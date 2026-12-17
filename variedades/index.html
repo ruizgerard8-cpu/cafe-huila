@@ -396,95 +396,13 @@
 
 
 
-    <form
-      action="https://formsubmit.co/origeneshuila@gmail.com"
-      method="POST"
-      class="space-y-6"
-    >
-
-
-      <!-- CONFIGURACIÓN FORMULARIO -->
-
-      <input
-        type="hidden"
-        name="_captcha"
-        value="false"
-      >
-
-
-      <input
-        type="hidden"
-        name="_subject"
-        value="Nueva consulta desde Café Mi Huila"
-      >
-
-
-      <input
-        type="hidden"
-        name="_template"
-        value="table"
-      >
-
-
-
-      <!-- NOMBRE -->
-
-      <input
-        class="w-full border rounded-lg p-3"
-        type="text"
-        name="nombre"
-        placeholder="Nombre"
-        required
-      >
-
-
-      <!-- EMAIL -->
-
-      <input
-        class="w-full border rounded-lg p-3"
-        type="email"
-        name="email"
-        placeholder="Correo electrónico"
-        required
-      >
-
-
-      <!-- EMPRESA -->
-
-      <input
-        class="w-full border rounded-lg p-3"
-        type="text"
-        name="empresa"
-        placeholder="Empresa"
-      >
-
-
-      <!-- MENSAJE -->
-
-      <textarea
-        class="w-full border rounded-lg p-3"
-        rows="6"
-        name="mensaje"
-        placeholder="Escriba su consulta..."
-        required
-      ></textarea>
-
-
-
-      <!-- BOTÓN -->
-
-      <div class="text-center">
-
-        <button
-          type="submit"
-          class="bg-black text-white px-8 py-3 rounded-lg hover:bg-gray-800 transition"
-        >
-          Enviar consulta
-        </button>
-
-      </div>
-
-    </form>
+    <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="c696ffa1-e607-4cd9-834f-5c5c70784e26">
+  <input type="text" name="name" required>
+  <input type="email" name="email" required>
+  <textarea name="message" required></textarea>
+  <button type="submit">Submit</button>
+</form>
 
   </div>
 
